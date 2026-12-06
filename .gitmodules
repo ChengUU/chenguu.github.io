@@ -1,0 +1,3 @@
+[submodule "hexo/themes/prontera"]
+	path = hexo/themes/prontera
+	url = https://github.com/ChengUU/hexo-theme-prontera.git
